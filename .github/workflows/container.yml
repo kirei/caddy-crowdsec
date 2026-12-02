@@ -3,7 +3,7 @@ name: Build container
 on:
   workflow_dispatch:
   schedule:
-    - cron: "15 3 * * *"
+    - cron: "15 3 * * 0"
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: ${{ github.repository }}
